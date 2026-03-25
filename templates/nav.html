@@ -1,0 +1,27 @@
+<nav class="navbar navbar-expand-lg navbar-dark" style="background: rgba(0, 0, 0, 0.2); backdrop-filter: blur(10px); position: fixed; top: 0; width: 100%; z-index: 1000;">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="{{ url_for('home') }}">
+      <span style="color: #fff;">My</span><span style="color: #ffd700;">App</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('home') }}">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('registration') }}">Sign Up</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link btn btn-outline-light ms-2 px-3" href="{{ url_for('login') }}">Login</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link btn btn-outline-light ms-2 px-3" href="{{ url_for('registrationdata') }}">View Registration</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>

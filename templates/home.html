@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - MyApp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding-top: 56px;
+        }
+        .hero-section {
+            min-height: calc(100vh - 56px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        .cta-btn {
+            padding: 12px 40px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            margin: 0 10px;
+            transition: transform 0.3s;
+        }
+        .cta-btn:hover {
+            transform: translateY(-3px);
+        }
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            padding: 2rem;
+            margin: 1rem;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    {% include 'nav.html' %}
+    
+    <div class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">Welcome to MyApp</h1>
+            <p class="hero-subtitle">Your journey to excellence starts here. Join thousands of users already transforming their experience.</p>
+            <div class="mt-4">
+                <a href="{{ url_for('registration') }}" class="btn btn-light btn-lg cta-btn">Get Started</a>
+                <a href="{{ url_for('login') }}" class="btn btn-outline-light btn-lg cta-btn">Login</a>
+            </div>
+            
+            <div class="row mt-5 pt-5">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <h3>🚀 Fast & Easy</h3>
+                        <p>Get started in minutes with our simple registration process</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <h3>🔒 Secure</h3>
+                        <p>Your data is protected with industry-standard security</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <h3>💡 Innovative</h3>
+                        <p>Access cutting-edge features tailored to your domain</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
